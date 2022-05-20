@@ -3,13 +3,13 @@ PUZZLE BOX
 ## **SOURCE** 
 YOUTUBE
 ### **WORK MECHANISM**
-a puzzle is a box in which to access the items present in the box, a puzzle has to be solved. To open this box, we have to solve 2 puzzles, to solve the first one, we have to install an RGB light showing red color, and we have to input the pattern of LEDs displayed on corresponding buttons, which turns to light green. The second puzzle has an input joystick which has to be turned according to the default puzzle-solving result. When both the puzzles are solved, the RGB bulb has to turn off, thus indicating that the puzzle is solved.
+a puzzle is a box in which to access the items present in the box, a puzzle has to be solved. To open this box,  the box must be opened by aligning the rings to make 4 distinct patterns (the initials E, P, and M, followed by a plus sign). After each alignment, a hidden chamber moves up one level (out of 5 total)and the rings must be aligned again to make the next symbol. By doing these steps a couple of times the box is opened.
 #### **LINK**
-https://www.youtube.com/watch?v=4Q1cgMPXPtU
+https://youtu.be/RDyD3_mSuaQ
 ##### **PHOTOS**
         
-![6d397cdf-8cf0-4a6d-9594-59d4b9707915](https://user-images.githubus
-![def392af-d4e5-4e06-839f-152baee3fb6f](https://user-images.githubusercontent.com/105289440/168488019-4e1104c9-4169-4dd6-8411-0d4ba39f6043.jpg)
-ercontent.com/105289440/168488016-327a180d-98c1-4a76-86ab-dcbba0c11e3f.jpg)
-![ea26b4a6-14c9-4272-82ac-fa687b649a55](https://user-images.githubusercontent.com/105289440/168488025-38bf28f9-bfba-4f14-9600-484c66f9529c.jpg)
- 
+![FD2U0TJHQVPYH8B](https://user-images.githubusercontent.com/105289440/169468422-22fbe4e2-ad3e-4608-a00a-fcd2f3a72d50.jpg)
+![FV22BNCHQVPYH2B](https://user-images.githubusercontent.com/105289440/169468433
+![FWQC14UHQVPYH3S](https://user-images.githubusercontent.com/105289440/169468445-33dcdb29-156f-4bc8-ba15-22d603051006.jpg)
+-a9ef6d3e-be09-4637-ae05-d8712fe624fe.jpg)
+
