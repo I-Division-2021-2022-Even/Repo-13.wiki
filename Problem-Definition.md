@@ -5,7 +5,7 @@ sn|  Questions|Answers | Objectives | functions | constraints
 3 |  what is the volume of puzzle box ? | 3 lit |   |   | yes
 4 |  what is the budget? | 1000 |   |   | yes
 5 |  what is the weight of the box? | light weight | yes |   |  
-6 |  puzzle box should be automated or semi automated? | semiautomated | yes |   |  
+6 |  2 | semiautomated | yes |   |  
 7 |  What should be the number of compartments in the box? | 3 | yes |   |  
 8 |  Should the box be user friendly | yes | yes |   |  
 9 |  What should be the time limit to solve puzzle | 2 minutes |   |   | yes
@@ -16,4 +16,16 @@ sn|  Questions|Answers | Objectives | functions | constraints
 14|  Should the box be transparent or opaque | Opaque | yes |   |  
 15|  Do you require any indications when box is opened? | yes |   | yes |  
 16|  Should the box open automatically after unlocking|yes|  |  |yes
+
+
+OBJECTIVES:
+
+| SN | OBJECTIVES |
+| -- | -- |
+| 1 |  What is the weight of the box ?|
+| 2 | puzzle box should be automated or semi automated?|
+| 3 | What should be the number of compartments in the box?|
+| 4 | Should the box be user friendly|
+| 5 | Do you want compartments? |
+| 6 | Should the box be transparent or opaque |
 
