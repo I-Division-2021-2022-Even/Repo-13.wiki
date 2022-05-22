@@ -29,3 +29,7 @@ OBJECTIVES:
 | 5 | Do you want compartments? |
 | 6 | Should the box be transparent or opaque |
 
+
+
+To design a puzzle box which is light weight, semi automated and user friendly. The box should be opaque
+
