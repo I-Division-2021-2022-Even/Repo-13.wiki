@@ -47,4 +47,4 @@ CONSTRAINTS:
 
 Problem Definition 1.2
 
-
+The puzzle box should be of dimension less than 1ft*1ft*1ft with a volume of 3 litres.The puzzle need to be solved within a time liimit of 2minutes. The design should be ready within 3 months within the budget of 1000 rupees. The box should be such that the user can store ornaments in it.
