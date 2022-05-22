@@ -30,6 +30,21 @@ OBJECTIVES:
 | 6 | Should the box be transparent or opaque |
 
 
+Problem Definition 1.1
+To design a puzzle box which is light weight, semi automated and user friendly, The box should be opaque with 3 compartments in it .
 
-To design a puzzle box which is light weight, semi automated and user friendly. The box should be opaque
+CONSTRAINTS:
+
+| SN | Constraints |
+| -- | -- |
+| 1 | what are the things to be stored? |
+| 2 | what is the dimensions of the box? |
+| 3 | what is the volume of puzzle box ? |
+| 4 | what is the budget? |
+| 5 | What should be the time limit to solve puzzle |
+| 6 | What should be the time limit to create the puzzle box |
+
+
+Problem Definition 1.2
+
 
