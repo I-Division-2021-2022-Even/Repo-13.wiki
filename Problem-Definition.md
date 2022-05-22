@@ -31,6 +31,7 @@ OBJECTIVES:
 
 
 Problem Definition 1.1
+
 To design a puzzle box which is light weight, semi automated and user friendly, The box should be opaque with 3 compartments in it .
 
 CONSTRAINTS:
@@ -50,7 +51,7 @@ Problem Definition 1.2
 The puzzle box should be of dimension less than 1ft*1ft*1ft with a volume of 3 litres. The puzzle need to be solved within a time limit of 2minutes. The design should be ready within 3 months within the budget of 1000 rupees. The box should be such that the user can store ornaments in it.
 
 
-FUNCYIONS:
+FUNCTIONS:
 | SN | Functions |
 | -- | -- |
 | 1 | Do you want to alert the user when the box is locked |
