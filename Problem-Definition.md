@@ -71,7 +71,22 @@ To design a puzzle box which is light weight, semi automated and user friendly. 
 
 
 
-
+MORPHOLOGICAL CHART
 
 
 <img width="533" alt="morphological chart" src="https://user-images.githubusercontent.com/105268310/169761706-8b7201e4-5550-48d2-bec4-70da59273821.png">
+
+
+PROJECT TREE
+
+
+
+
+
+<img width="1120" alt="tree 2" src="https://user-images.githubusercontent.com/105268310/169762429-6056f557-c482-4d3f-a6bd-5a1b844a98f3.png">
+
+
+
+
+
+
