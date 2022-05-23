@@ -77,7 +77,7 @@ MORPHOLOGICAL CHART
 <img width="533" alt="morphological chart" src="https://user-images.githubusercontent.com/105268310/169761706-8b7201e4-5550-48d2-bec4-70da59273821.png">
 
 
-PROJECT TREE
+FUNCTION TREE
 
 
 
