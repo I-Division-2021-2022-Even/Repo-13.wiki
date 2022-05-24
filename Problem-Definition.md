@@ -89,6 +89,7 @@ FUNCTION TREE
 
 
 
-<img width="1120" alt="tree 2" src="https://user-images.githubusercontent.com/105268310/169848195-05f86a7c-e16e-4cb5-ae93-e8fe145076ff.png">
+<img width="945" alt="tree 2" src="https://user-images.githubusercontent.com/105268310/169999404-a93e0642-3bbe-4b5f-865a-1d36b14cb200.png">
+
 
 
