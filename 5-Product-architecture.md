@@ -24,6 +24,12 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 ###  5.1  Justification for scores given
 
+1 | Safety | 0 | datum
+-- | -- | -- | --
+Ease of Use | 0 | datum
+Portability | 0 | datum
+Use of Standard Parts | 0 | datum
+Cost | 0 | datum
 
 
 
