@@ -56,3 +56,21 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 | Data | -- | -- | -- |
 | Material | √ | -- | √ | 
 
+
+|Solve the puzzle | Store things in box | Indication | Open the box |
+|-----------------|---------------------|------------|--------------|
+| Energy | -- | -- | √ |
+| Data | -- | √ | √ |
+| Material | -- | -- | -- |
+
+| Indication | Store things in box | Solve the puzzle | Open the box |
+|------------|---------------------|------------------|--------------|
+| Energy | -- | -- | -- |
+| Data | -- | √ | √ |
+| Material | -- | -- | -- |
+
+| Open the box | Store things in box | Solve the puzzle | Indication |
+|--------------|---------------------|------------------|------------|
+| Energy | -- | √ | -- |
+| Data | -- | √ | √ |
+| Material | √ | -- | -- |
