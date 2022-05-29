@@ -63,10 +63,15 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 
+### 5.3  Justification statement
 
 
 
-###  5.3  Function clustering
+
+
+
+
+###  5.4  Function clustering
 
 
 
@@ -79,7 +84,7 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 
-### 5.4  Interaction between sub systems.
+### 5.5  Interaction between sub systems.
 
 
 | Store things in the box | Solve the puzzle | Indication | Open the box |
