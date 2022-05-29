@@ -39,7 +39,11 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 ###  5.3  Function clustering
-![image](https://user-images.githubusercontent.com/105065687/170667361-f876ff1d-5aa6-47e2-a7ca-ce7835f91e81.png)
+
+
+
+
+<img width="760" alt="fn cluster" src="https://user-images.githubusercontent.com/105268310/170861892-db962f51-6c5c-4b99-a16d-2f07aca046d3.png">
 
 
 
@@ -56,21 +60,3 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 | Data | -- | -- | -- |
 | Material | √ | -- | √ | 
 
-
-|Solve the puzzle | Store things in box | Indication | Open the box |
-|-----------------|---------------------|------------|--------------|
-| Energy | -- | -- | √ |
-| Data | -- | √ | √ |
-| Material | -- | -- | -- |
-
-| Indication | Store things in box | Solve the puzzle | Open the box |
-|------------|---------------------|------------------|--------------|
-| Energy | -- | -- | -- |
-| Data | -- | √ | √ |
-| Material | -- | -- | -- |
-
-| Open the box | Store things in box | Solve the puzzle | Indication |
-|--------------|---------------------|------------------|------------|
-| Energy | -- | √ | -- |
-| Data | -- | √ | √ |
-| Material | √ | -- | -- |
