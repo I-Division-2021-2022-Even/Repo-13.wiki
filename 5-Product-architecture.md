@@ -57,6 +57,7 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 ### 5.2  Selected design
 
 
+![image](https://user-images.githubusercontent.com/105439372/170883253-cc11e49c-6014-4206-a35d-65aa77171093.png)
 
 
 
