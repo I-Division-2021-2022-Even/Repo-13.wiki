@@ -66,7 +66,7 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 ### 5.3  Justification statement
 
 
-
+The maze puzzle box is the locking system where its complicated to solve the puzzle to unlock the box .It even has some of the standard parts involved in its construction with easy controls and it is also convenient to carry . It can made by using affordable things. 
 
 
 
