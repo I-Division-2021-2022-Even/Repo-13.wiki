@@ -24,12 +24,33 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 ###  5.1  Justification for scores given
 
-1 | Safety | 0 | datum
--- | -- | -- | --
-Ease of Use | 0 | datum
-Portability | 0 | datum
-Use of Standard Parts | 0 | datum
-Cost | 0 | datum
+| Design no | Objective | Score Allocated | Justification for the Score |
+|-----------|-----------|-----------------|-----------------------------|
+| 1 | Safety | 0 | datum |          
+| 1 | Ease of Use | 0   |   datum  |
+| 1 | Portability | 0 |  datum  | 
+| 1 | Use of Standard Parts | 0  |   datum |
+| 1 | Cost |  0  | datum   |
+| 2 | Safety |-9|  wear and tear of conveyer belt   |
+| 2 | Ease of Use | -5  | bit complicated comapred to datum  |
+| 2 | Portability |  8  |  can be carried easily   |
+| 2 | Use of Standard Parts | -4   |  minimum use   |
+| 2 | Cost | 5   |  affordable  |
+| 3 | Safety | 9  |  complicated to solve puzzle   |   
+| 3 | Ease of Use |10    |  easy controls   |
+| 3 | Portability | 0   |  both are easily carryable   |
+| 3 | Use of Standard Parts | 4  |  more standard parts are involved in construction   |
+| 3 | Cost |  5  |  affordable  |
+| 4 | Safety |  -9 |  puzzle can be easily solved  |  
+| 4 | Ease of Use |  5  | can be easily controlled    |
+| 4 | Portability |  0  |   both are easily carryable  |
+| 4 | Use of Standard Parts |  4  |   more standard parts are involved in construction  |
+| 4 | Cost |  5  |  affordable  |
+| 5 | Safety | -9  |  less complications in puzzle   | 
+| 5 | Ease of Use | 0   |  both can be easily controlled   |
+| 5 | Portability |  -8  |   large design and acquires more space  |
+| 5 | Use of Standard Parts | 0    | same as datum    |
+| 5 | Cost | 5   |  affordable  |
 
 
 
