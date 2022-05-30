@@ -39,7 +39,18 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 ###  5.3  Function clustering
-![image](https://user-images.githubusercontent.com/105065687/170667361-f876ff1d-5aa6-47e2-a7ca-ce7835f91e81.png)
+
+
+
+
+
+
+
+
+
+
+<img width="760" alt="fn cluster" src="https://user-images.githubusercontent.com/105268310/170965860-da1a839b-0d02-4411-93f7-645fd73669f9.png">
+
 
 
 
