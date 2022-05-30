@@ -29,3 +29,16 @@
 ||portability|-8|large design and acquires more space|
 ||use of standard parts|0|same as datum|
 ||cost|5|affordable|
+
+
+
+
+
+
+
+### Justification statement
+
+
+
+
+
