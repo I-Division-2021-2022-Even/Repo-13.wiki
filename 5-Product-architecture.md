@@ -4,14 +4,14 @@
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Safety | 9 | datum | - | + | - | - | 
-| Ease of use | 5 | datum | - | ++ | + | 0 |  
-| Portability | 8 | datum | + | 0 | 0 | - |     
-| Use of standard parts | 4 | datum | - | + | + | 0 |     
-| Cost | 5 | datum | + | + | + | + | 
-| Score(+) |   | 0 | 13 | 28 | 14 | 5 |   
-| Score (-) |   | 0 | 18 | 0 | 9 | -17 |    
-| Total |   | 0 | -5 | 28 | 5 | -12|
+| Store things| 6 | datum | + | + | 0 | 0 | 
+| Indication | 8 | datum | + | + | + | + |  
+| Solve the puzzle | 9 | datum | - | ++ | - | - |     
+| Open the box | 7 | datum | 0 | + | + | - |     
+| Cost | 5 | datum | + | 0 | + | + | 
+| Score(+) |   | 0 | 19 | 39 | 20 | 20 |   
+| Score (-) |   | 0 | -9 | 0 | -9 | -16 |    
+| Total |   | 0 | 10 | 39 | 11 | 4 |
   
 
 
