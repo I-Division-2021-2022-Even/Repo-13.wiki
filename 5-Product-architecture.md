@@ -29,31 +29,31 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 |DESIGN|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE GIVEN SCORE|
 |------|---------|---------------|---------------------------------|
-|1.|store things in the box|0|datum|
-||indication|0|datum|
-||solve the puzzle|0|datum|
-||open the box|0|datum|
-||cost|0|datum|				
+|1.|Store things in the box|0|datum|
+||Indication|0|datum|
+||Solve the puzzle|0|datum|
+||Open the box|0|datum|
+||Cost|0|datum|				
 |2|Store things in the box|6|comparatively has more space than datum|
-||indication|8|has the provision to indicate the switch|
+||Indication|8|has the provision to indicate the switch|
 ||Solve the box|-9|comparatively easy to solve the puzzle|
-||open the box|0|same as that of datum|
-||cost|5|affordable|
-|3|store things in the box|6|comparatively has more space than datum|
-||indication|8|has better indication than datum|
-||solve the puzzle|18|bit tough to solve the puzzle to open the box|
-||open the box|7|has a better mechanism|
-||cost|0|same as that of datum|
-|4|store things in the box|0|same as that of datum|
-||indication|8|easy to install compared to the datum|
-||solve the puzzle|-9|easy to solve|
-||open the box|7|has the better opening mechanism|
-||cost|5|affordable|
+||Open the box|0|same as that of datum|
+||Cost|5|affordable|
+|3|Store things in the box|6|comparatively has more space than datum|
+||Indication|8|has better indication than datum|
+||Solve the puzzle|18|bit tough to solve the puzzle to open the box|
+||Open the box|7|has a better mechanism|
+||Cost|0|same as that of datum|
+|4|Store things in the box|0|same as that of datum|
+||Indication|8|easy to install compared to the datum|
+||Solve the puzzle|-9|easy to solve|
+||Open the box|7|has the better opening mechanism|
+||Cost|5|affordable|
 |5|Store things in the box|0|same as that of the datum|
-||indication|0|same as that of datum|
-||solve the puzzle|-9|easy to solve|
-||open the box|7|has a better opening mechanism|
-||cost|5|cheaper than datum|
+||Indication|0|same as that of datum|
+||Solve the puzzle|-9|easy to solve|
+||Open the box|7|has a better opening mechanism|
+||Cost|5|cheaper than datum|
 
 
 
