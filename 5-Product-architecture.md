@@ -4,11 +4,11 @@
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Store things| 6 | datum | + | + | 0 | 0 | 
-| Indication | 8 | datum | + | + | + | + |  
-| Solve the puzzle | 9 | datum | - | ++ | - | - |     
-| Open the box | 7 | datum | 0 | + | + | - |     
-| Cost | 5 | datum | + | 0 | + | + | 
+| Store things| 6 | Datum | + | + | 0 | 0 | 
+| Indication | 8 | Datum | + | + | + | + |  
+| Solve the puzzle | 9 | Datum | - | ++ | - | - |     
+| Open the box | 7 | Datum | 0 | + | + | - |     
+| Cost | 5 | Datum | + | 0 | + | + | 
 | Score(+) |   | 0 | 19 | 39 | 20 | 20 |   
 | Score (-) |   | 0 | -9 | 0 | -9 | -16 |    
 | Total |   | 0 | 10 | 39 | 11 | 4 |
@@ -29,31 +29,31 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 |DESIGN|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE GIVEN SCORE|
 |------|---------|---------------|---------------------------------|
-|1.|Store things in the box|0|datum|
-||Indication|0|datum|
-||Solve the puzzle|0|datum|
-||Open the box|0|datum|
-||Cost|0|datum|				
-|2|Store things in the box|6|comparatively has more space than datum|
-||Indication|8|has the provision to indicate the switch|
-||Solve the box|-9|comparatively easy to solve the puzzle|
-||Open the box|0|same as that of datum|
-||Cost|5|affordable|
-|3|Store things in the box|6|comparatively has more space than datum|
-||Indication|8|has better indication than datum|
-||Solve the puzzle|18|bit tough to solve the puzzle to open the box|
-||Open the box|7|has a better mechanism|
-||Cost|0|same as that of datum|
-|4|Store things in the box|0|same as that of datum|
-||Indication|8|easy to install compared to the datum|
-||Solve the puzzle|-9|easy to solve|
-||Open the box|7|has the better opening mechanism|
-||Cost|5|affordable|
-|5|Store things in the box|0|same as that of the datum|
-||Indication|0|same as that of datum|
-||Solve the puzzle|-9|easy to solve|
-||Open the box|7|has a better opening mechanism|
-||Cost|5|cheaper than datum|
+|1.|Store things in the box|0|Datum|
+||Indication|0|Datum|
+||Solve the puzzle|0|Datum|
+||Open the box|0|Datum|
+||Cost|0|Datum|				
+|2|Store things in the box|6|Comparatively has more space than datum|
+||Indication|8|Has the provision to indicate the switch|
+||Solve the box|-9|Comparatively easy to solve the puzzle|
+||Open the box|0|Same as that of datum|
+||Cost|5|Affordable|
+|3|Store things in the box|6|Comparatively has more space than datum|
+||Indication|8|Has better indication than datum|
+||Solve the puzzle|18|Bit tough to solve the puzzle to open the box|
+||Open the box|7|Has a better mechanism|
+||Cost|0|Same as that of datum|
+|4|Store things in the box|0|Same as that of datum|
+||Indication|8|Easy to install compared to the datum|
+||Solve the puzzle|-9|Easy to solve|
+||Open the box|7|Has the better opening mechanism|
+||Cost|5|Affordable|
+|5|Store things in the box|0|Same as that of the datum|
+||Indication|0|Same as that of datum|
+||Solve the puzzle|-9|Easy to solve|
+||Open the box|7|Has a better opening mechanism|
+||Cost|5|Cheaper than datum|
 
 
 
