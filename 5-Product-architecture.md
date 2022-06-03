@@ -4,8 +4,8 @@
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Store things| 6 | Datum | + | + | 0 | 0 | 
-| Indication | 8 | Datum | + | + | + | + |  
+| Easy to carry | 6 | Datum | + | + | 0 | 0 | 
+| semi-automated | 8 | Datum | + | + | + | + |  
 | Solve the puzzle | 9 | Datum | - | ++ | - | - |     
 | Open the box | 7 | Datum | 0 | + | + | - |     
 | Cost | 5 | Datum | + | 0 | + | + | 
