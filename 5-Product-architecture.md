@@ -64,7 +64,10 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 
-![image](https://user-images.githubusercontent.com/105268310/170973993-3fb1a476-eb01-4983-a39c-cff7847bb86f.png)
+![IMG20220602111708-03](https://user-images.githubusercontent.com/105439372/171676963-a8d1fe0e-8244-4aab-ae74-5f7218b1d0ce.jpeg)
+
+
+
 
 
 
