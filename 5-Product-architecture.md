@@ -4,14 +4,14 @@
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Easy to carry | 6 | Datum | + | + | 0 | 0 | 
-| semi-automated | 8 | Datum | + | + | + | + |  
-| Solve the puzzle | 9 | Datum | - | ++ | - | - |     
-| Open the box | 7 | Datum | 0 | + | + | - |     
-| Cost | 5 | Datum | + | 0 | + | + | 
-| Score(+) |   | 0 | 19 | 39 | 20 | 20 |   
-| Score (-) |   | 0 | -9 | 0 | -9 | -16 |    
-| Total |   | 0 | 10 | 39 | 11 | 4 |
+| Easy to carry | 6 | Datum | - | 0 | 0 | 0 | 
+| Semi-automated | 8 | Datum | 0 | + | + | 0 |  
+| User friendly | 9 | Datum | - | + | + | - |     
+| Difficulty level | 7 | Datum | + | ++ | - | + |     
+| Less maintenance | 5 | Datum | 0 | - | + | + | 
+| Score(+) |   | 0 | 7 | 31 | 20 | 12 |   
+| Score (-) |   | 0 | -15 | -5 | -9 | -9 |    
+| Total |   | 0 | -8 | 26 | 11 | 3 |
   
 
 
@@ -29,31 +29,31 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 |DESIGN|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE GIVEN SCORE|
 |------|---------|---------------|---------------------------------|
-|1.|Store things in the box|0|Datum|
-||Indication|0|Datum|
-||Solve the puzzle|0|Datum|
-||Open the box|0|Datum|
-||Cost|0|Datum|				
-|2|Store things in the box|6|Comparatively has more space than datum|
-||Indication|8|Has the provision to indicate the switch|
-||Solve the box|-9|Comparatively easy to solve the puzzle|
-||Open the box|0|Same as that of datum|
-||Cost|5|Affordable|
-|3|Store things in the box|6|Comparatively has more space than datum|
-||Indication|8|Has better indication than datum|
-||Solve the puzzle|18|Bit tough to solve the puzzle to open the box|
-||Open the box|7|Has a better mechanism|
-||Cost|0|Same as that of datum|
-|4|Store things in the box|0|Same as that of datum|
-||Indication|8|Easy to install compared to the datum|
-||Solve the puzzle|-9|Easy to solve|
-||Open the box|7|Has the better opening mechanism|
-||Cost|5|Affordable|
-|5|Store things in the box|0|Same as that of the datum|
-||Indication|0|Same as that of datum|
-||Solve the puzzle|-9|Easy to solve|
-||Open the box|7|Has a better opening mechanism|
-||Cost|5|Cheaper than datum|
+|1.|Easy to carry |0| Datum |
+||Semi automated |0| Datum |
+||User friendly |0|Datum|
+||Difficulty level |0|Datum|
+||Less maintenance |0|Datum|				
+|2|Easy to carry|6|Comparatively difficult to carry |
+||Semi automated|8|Same as that of datum|
+||User friendly|-9|Puzzle can be easily solved |
+||Difficulty level|0|Comparitively easy to solve the puzzle|
+||Less maintenance|5|Same as that of datum |
+|3|Easy to carry|6|Same as that of datum|
+||Semi automated|8|Has better automations than datum|
+||User friendly|18|Has better mechanism |
+||Difficulty level|7|Bit tough to solve the puzzle|
+||Less maintenance|0|Maintenance is required |
+|4|Easy to carry|0|Same as that of datum|
+||Semi automated|8|Easy to install compared to the datum|
+||User friendly|-9|Easy to install compared to the datum |
+||Difficulty level|7|Easy to solve the puzzle |
+||Less maintenance|5|Has better opening mechanism|
+|5|Easy to carry|0|Same as that of the datum|
+||Semi automated|0|Same as that of datum|
+||User friendly|-9|Efforts to be applied to solve the puzzle |
+||Difficulty level|7|Difficult to solve as compared to datum|
+||Less maintenance|5|No much maintainance is required |
 
 
 
