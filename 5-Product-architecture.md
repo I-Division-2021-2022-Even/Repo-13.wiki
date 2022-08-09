@@ -90,7 +90,8 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 
 
 
-<img width="760" alt="fn cluster" src="https://user-images.githubusercontent.com/105268310/170965860-da1a839b-0d02-4411-93f7-645fd73669f9.png">
+<img width="947" alt="fonal fn cluster" src="https://user-images.githubusercontent.com/105268310/183675565-62184cf2-b799-453a-894a-22b5631b8a61.png">
+
 
 
 
