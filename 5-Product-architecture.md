@@ -103,26 +103,26 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 ### 5.4  Interaction between sub systems.
 
 
-| Store things in the box | Solve the puzzle | Indication | Open the box |
+| Store things in the box | Solve the puzzle | Sense the solved puzzle | Open the box |
 |-------------------------|------------------|------------|--------------|
 | Energy | -- | -- | -- |
 | Data | -- | -- | -- |
 | Material | √ | -- | √ | 
 
 
-|Solve the puzzle | Store things in box | Indication | Open the box |
+|Solve the puzzle | Store things in box | Sense the solved puzzle | Open the box |
 |-----------------|---------------------|------------|--------------|
 | Energy | -- | -- | √ |
 | Data | -- | √ | √ |
 | Material | -- | -- | -- |
 
-| Indication | Store things in box | Solve the puzzle | Open the box |
+| Sense the solved puzzle | Store things in box | Solve the puzzle | Open the box |
 |------------|---------------------|------------------|--------------|
 | Energy | -- | -- | -- |
 | Data | -- | √ | √ |
 | Material | -- | -- | -- |
 
-| Open the box | Store things in box | Solve the puzzle | Indication |
+| Open the box | Store things in box | Solve the puzzle | Sense the solved puzzle |
 |--------------|---------------------|------------------|------------|
 | Energy | -- | √ | -- |
 | Data | -- | √ | √ |
